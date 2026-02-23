@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - MyPokePack</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MyPokePack</h1>
+        <h2>Connexion</h2>
+
+        <form action="/login" method="post">
+            <label>Email</label>
+            <input type="text" name="email">
+
+            <label>Mot de passe</label>
+            <input type="password" name="password">
+
+            <button type="submit">Se connecter</button>
+        </form>
+
+        <p>Pas de compte ? <a href="/register">S'inscrire</a></p>
+    </div>
+</body>
+</html>

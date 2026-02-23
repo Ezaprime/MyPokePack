@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - MyPokePack</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ma Collection</h1>
+
+        <p>Nombre de cartes : {{.Total}}</p>
+
+        <form action="/open-pack" method="post">
+            <button type="submit">Ouvrir un pack</button>
+        </form>
+
+        <a href="/logout">Se deconnecter</a>
+
+        <div class="cards-grid">
+            {{range .Cards}}
+            <div class="card">
+                <img src="{{.PokemonImage}}" alt="{{.PokemonName}}">
+                <h3>{{.PokemonName}}</h3>
+                <p>{{.PokemonTypes}}</p>
+            </div>
+            {{end}}
+        </div>
+    </div>
+</body>
+</html>

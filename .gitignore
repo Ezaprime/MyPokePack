@@ -1,0 +1,7 @@
+*.db
+*.exe
+*.test
+*.out
+vendor/
+.vscode/
+.idea/
